@@ -5,7 +5,7 @@ Build KernelSU + SUSFS kernel for OnePlus 8 series devices using GitHub Actions.
 ## Supported Devices
 
 - OnePlus 8 (instantnoodle)
-- OnePlus 8 Pro (instantnoodlep)
+- OnePlus 8 Pro (instantnoodle)
 - OnePlus 8T (kebab)
 - OnePlus 9R (lemonades)
 

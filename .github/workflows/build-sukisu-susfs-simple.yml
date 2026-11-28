@@ -6,7 +6,7 @@ on:
 
 env:
   KERNEL_SOURCE: https://github.com/LineageOS/android_kernel_oneplus_sm8250.git
-  KERNEL_BRANCH: lineage-23.0
+  KERNEL_BRANCH: lineage-24.0
   DEFCONFIG: vendor/kona-perf_defconfig
 
 jobs:
@@ -310,7 +310,7 @@ jobs:
           rm -rf .git modules patch ramdisk
           cp ../out/arch/arm64/boot/Image .
           sed -i 's/do.devicecheck=.*/do.devicecheck=1/g' anykernel.sh
-          sed -i 's/device.name1=.*/device.name1=instantnoodlep/g' anykernel.sh
+          sed -i 's/device.name1=.*/device.name1=instantnoodle/g' anykernel.sh
           sed -i 's|block=.*|block=/dev/block/bootdevice/by-name/boot;|g' anykernel.sh
           sed -i 's/is_slot_device=.*/is_slot_device=1;/g' anykernel.sh
 

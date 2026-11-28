@@ -4,7 +4,7 @@ set -e
 # Configuration - can be overridden via environment variables
 # Using official LineageOS kernel source
 KERNEL_SOURCE="${KERNEL_SOURCE:-https://github.com/LineageOS/android_kernel_oneplus_sm8250.git}"
-KERNEL_BRANCH="${KERNEL_BRANCH:-lineage-23.0}"
+KERNEL_BRANCH="${KERNEL_BRANCH:-lineage-24.0}"
 DEFCONFIG="${DEFCONFIG:-vendor/kona-perf_defconfig}"
 DEVICE_NAME="${DEVICE_NAME:-OnePlus8_Series}"
 KERNELSU_VARIANT="${KERNELSU_VARIANT:-ksu}"
@@ -269,7 +269,7 @@ package_kernel() {
     sed -i "s/do.devicecheck=.*/do.devicecheck=1/g" anykernel.sh
     sed -i "s/do.modules=.*/do.modules=0/g" anykernel.sh
     sed -i "s/device.name1=.*/device.name1=instantnoodle/g" anykernel.sh
-    sed -i "s/device.name2=.*/device.name2=instantnoodlep/g" anykernel.sh
+    sed -i "s/device.name2=.*/device.name2=instantnoodle/g" anykernel.sh
     sed -i "s|block=.*|block=/dev/block/bootdevice/by-name/boot;|g" anykernel.sh
     sed -i "s/is_slot_device=.*/is_slot_device=1;/g" anykernel.sh
 
